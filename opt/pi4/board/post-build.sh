@@ -54,7 +54,7 @@ rm -rf ${TARGET_DIR}/usr/lib/python3/pydoc.pyc
 rm -rf ${TARGET_DIR}/usr/lib/python3/doctest.pyc
 rm -rf ${TARGET_DIR}/usr/lib/python3/mailbox.pyc
 rm -rf ${TARGET_DIR}/usr/lib/python3/zipfile.pyc
-rm -rf ${TARGET_DIR}/usr/lib/python3/tarfile.pyc
+# tarfile stays. archive.py imports it to extract a gzip of a tar archive.
 rm -rf ${TARGET_DIR}/usr/lib/python3/pickletools.pyc
 rm -rf ${TARGET_DIR}/usr/lib/python3/turtledemo
 rm -rf ${TARGET_DIR}/usr/lib/python3/unittest
